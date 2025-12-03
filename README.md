@@ -9,7 +9,7 @@ Welcome to my quantum computing journey! This portfolio showcases my work across
 - [Clinical Trial Optimization](#-clinical-trial-optimization)
 - [Quantum Gate Tomography](#-quantum-gate-tomography)
 - [Potomac Quantum Hackathon 2025](#-potomac-quantum-hackathon-2025)
-- [FLIQ Quantum Art Challenge](#-fliq-quantum-art-challenge) 🥇
+- [FLIQ Quantum Art Challenge](#-fliq-quantum-art-challenge)
 - [IBM Qiskit QGSS 2025 Lab Solutions](#-ibm-qiskit-qgss-2025-lab-solutions)
 
 
