@@ -2,7 +2,16 @@
 
 Welcome to my quantum computing journey! This portfolio showcases my work across quantum algorithms, optimization, quantum machine learning, and creative applications of quantum computing.
 
-## 🏆 Highlighted Projects
+## 📑 Table of Contents
+
+**Projects**
+
+- [Clinical Trial Optimization](#-clinical-trial-optimization)
+- [Quantum Gate Tomography](#-quantum-gate-tomography)
+- [Potomac Quantum Hackathon 2025](#-potomac-quantum-hackathon-2025)
+- [FLIQ Quantum Art Challenge](#-fliq-quantum-art-challenge) 🥇
+- [IBM Qiskit QGSS 2025 Lab Solutions](#-ibm-qiskit-qgss-2025-lab-solutions)
+
 
 ### 🏥 [Clinical Trial Optimization](https://github.com/QuitttCat/Clinical-Trial-Optimization)
 **Bradford Quantum Computing Hackathon | Quantinuum & Ingenii Challenge**
